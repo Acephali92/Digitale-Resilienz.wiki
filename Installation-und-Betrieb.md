@@ -24,4 +24,15 @@ cd Digitale-Resilienz
 # Starten
 docker compose up -d
 
+git clone https://github.com/Acephali92/Digitale-Resilienz.git
+cd Digitale-Resilienz
+
+# Virtuelle Umgebung erstellen
+python -m venv venv
+source venv/bin/activate    # Linux/Mac
+# venv\Scripts\activate     # Windows
+
+pip install -r requirements.txt
+python run.py
+
 *Tipp für den produktiven Einsatz:* Achte beim Deployment darauf, das System hinter einem Reverse-Proxy (z. B. Traefik oder Nginx) zu betreiben und TLS zwingend zu erzwingen, um die Übertragungssicherheit zu garantieren.
