@@ -5,6 +5,7 @@ Diese Dokumentation richtet sich an Personen, die das Toolkit lokal aufsetzen od
 ## Systemvoraussetzungen
 - Python 3.9+
 - Pip & Git
+- Docker + Docker Compose (für die empfohlene Installationsvariante)
 - Eine isolierte Umgebung (Virtual Environment) wird dringend empfohlen, um Systemkonflikte zu vermeiden.
 
 ## Sicherheitsarchitektur
@@ -23,6 +24,10 @@ cd Digitale-Resilienz
 
 # Starten
 docker compose up -d
+
+Das Toolkit ist danach unter http://localhost:5000 erreichbar.
+
+
 
 git clone https://github.com/Acephali92/Digitale-Resilienz.git
 cd Digitale-Resilienz
