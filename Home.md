@@ -4,7 +4,18 @@ Dieses Projekt liefert die Werkzeuge, um sich effektiv gegen staatlichen oder in
 
 Das Toolkit richtet sich an kritische Bürger, Friedensaktivisten, Journalisten & Whistleblower. Es bietet praxisnahe Lösungen, um sich sicher zu vernetzen, Informationen kritisch zu prüfen und sich vor digitaler Repression zu schützen. Jede Funktion des Projekts ordnet sich einem zentralen ethischen Prinzip unter: Technologie muss den Menschen als Zweck an sich behandeln und niemals als bloßes Mittel zur Datengewinnung oder Kontrolle.
 
-**Zentrale Säulen des Projekts:**
-1. **Datensouveränität:** Keine Tracker, keine externen Abhängigkeiten.
-2. **Aufklärung:** Werkzeuge zur Dekonstruktion von Mediennarrativen.
-3. **Schutz:** Konkrete Anleitungen für digitale und physische Sicherheit.
+### Zentrale Prinzipien
+- **Datensouveränität** als Grundrecht
+- Technologie dient dem Menschen – nicht umgekehrt
+- Praktisch einsetzbar, auch unter Druck
+- Vollständig offline-fähig und self-hostbar
+
+### Was du hier findest
+- Praktische Anleitungen für digitale Selbstverteidigung
+- OpSec- und Aktivismus-Checklisten
+- Werkzeuge zur Erkennung von Propaganda und Narrativen
+- Komplette Self-Hosting-Anleitung (auch ohne Internet nach der Installation)
+
+**Keine Tracker. Keine Telemetrie. Deine Daten bleiben bei dir.**
+
+**Jetzt starten →** [Installation & Betrieb](Installation-und-Betrieb)
