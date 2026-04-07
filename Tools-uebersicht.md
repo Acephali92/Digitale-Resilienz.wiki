@@ -15,10 +15,10 @@ Hier findest du eine Übersicht über alle integrierten Werkzeuge des Widerstand
 | Lokaler SIFT-Assistent        | Schnelle Faktencheck-Methode               | Ja            | Desinformation erkennen       |
 
 ## Geplante Funktionen (Roadmap)
-- Einfacher Whistleblowing-Assistent
--(Dezentraler Dateitresor) Verschlüsselte Cloud Lösungen
--Euphemismus-Tabelle (Jeder kann beitragen) (Unwort des Jahres)
-- Feed-Liste Empfehlungen der bisherigen Teilnehmer (Medien Beliebtheitsranking)
+* - Einfacher Whistleblowing-Assistent
+* -(Dezentraler Dateitresor) Verschlüsselte Cloud Lösungen
+* -Euphemismus-Tabelle (Jeder kann beitragen) (Unwort des Jahres)
+* - Feed-Liste Empfehlungen der bisherigen Teilnehmer (Medien Beliebtheitsranking)
 
 **Tipp:** Alle Tools sind so gestaltet, dass sie **keine Internetverbindung** benötigen und keine Daten nach außen senden.
 
