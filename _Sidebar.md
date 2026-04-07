@@ -1,13 +1,13 @@
 # Widerstands-Toolkit
 
-[🏠 Startseite](Home)
-[⚙️ Installation & Betrieb](Installation-und-Betrieb)
-[🛡️ Sicherheit & Privatsphäre](Sicherheit-und-Privatsphaere)
-[✊ Aktivismus & OpSec](Aktivismus-und-OpSec)
-[🔧 Tools & Funktionen](Tools-uebersicht)
-[📚 Glossar & Methoden](Glossar)
-[🤝 Mitwirken](Mitwirken)
-[❓ Häufige Fragen](FAQ)
+* [🏠 Startseite](Home)
+* [⚙️ Installation & Betrieb](Installation-und-Betrieb)
+* [🛡️ Sicherheit & Privatsphäre](Sicherheit-und-Privatsphaere)
+* [✊ Aktivismus & OpSec](Aktivismus-und-OpSec)
+* [🔧 Tools & Funktionen](Tools-uebersicht)
+* [📚 Glossar & Methoden](Glossar)
+* [🤝 Mitwirken](Mitwirken)
+* [❓ Häufige Fragen](FAQ)
 
 ---
 
