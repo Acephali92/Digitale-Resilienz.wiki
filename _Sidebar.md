@@ -1,16 +1,36 @@
 # Widerstands-Toolkit
 
-* [🏠 Startseite](Home)
-* [⚙️ Installation & Betrieb](Installation-und-Betrieb)
-* [🛡️ Sicherheit & Privatsphäre](Sicherheit-und-Privatsphaere)
-* [✊ Aktivismus & OpSec](Aktivismus-und-OpSec)
-* [🔧 Tools & Funktionen](Tools-uebersicht)
-* [📚 Glossar & Methoden](Glossar)
-* [🤝 Mitwirken](Mitwirken)
-* [❓ Häufige Fragen](FAQ)
+**[Live-Demo](https://digitale-resilienz.onrender.com)**
 
 ---
 
-**Wichtige Downloads**
-- [Offline-PDF (komplett)](https://github.com/Acephali92/Digitale-Resilienz/releases/download/latest/Widerstands-Toolkit_Offline.pdf)
+## Navigation
+
+* [Startseite](Home)
+* [Installation & Betrieb](Installation-und-Betrieb)
+
+### Themen
+* [Privatsphäre](Privatsphaere)
+* [Sicherheit](Sicherheit-und-Privatsphaere)
+* [Resilienz](Resilienz)
+* [Aktivismus & OpSec](Aktivismus-und-OpSec)
+* [Frieden](Frieden)
+
+### Ressourcen
+* [Tools-Verzeichnis (136+)](Tools-uebersicht)
+* [Glossar & Methoden](Glossar)
+
+### Community
+* [Mitwirken](Mitwirken)
+* [Häufige Fragen](FAQ)
+
+---
+
+## Downloads
+
+- [Offline-PDF](https://github.com/Acephali92/Digitale-Resilienz/releases/download/latest/Widerstands-Toolkit_Offline.pdf)
 - [Checklisten-Paket](https://github.com/Acephali92/Digitale-Resilienz/raw/main/checklisten.zip)
+
+---
+
+**Open Source | Self-hostbar | Offline-fähig**
